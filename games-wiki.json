@@ -3,7 +3,7 @@
   "games": [
     { "name": "Endfield", "exe": "endfield.exe", "folder": "win64", "minutes": 16 },
     { "name": "Where Winds Meet", "exe": "wwm.exe", "folder": "win64", "minutes": 16 },
-    { "name": "Marvel Rivals", "exe": "rivals-win64-shipping.exe", "folder": "win64", "minutes": 16 },
+    { "name": "Marvel Rivals", "exe": "Marvel-Win64-Shipping.exe", "folder": "Win64", "minutes": 16 },
     { "name": "Roblox", "exe": "roblox.exe", "folder": "roblox", "minutes": 16 },
     { "name": "Aniimo", "exe": "aniimo.exe", "folder": "win64", "minutes": 16 },
     { "name": "Zenless Zone Zero", "exe": "zenlesszonezero.exe", "folder": "zenlesszonezero game", "minutes": 16 },
