@@ -2,11 +2,76 @@
   "version": 1,
   "games": [
     {
-      "name": "Arknights: Endfield",
-      "exe": "Endfield.exe",
+      "name": "Endfield",
+      "exe": "endfield.exe",
+      "folder": "win64",
+      "minutes": 16
+    },
+    {
+      "name": "Where Winds Meet",
+      "exe": "wwm.exe",
+      "folder": "win64",
+      "minutes": 16
+    },
+    {
+      "name": "Marvel Rivals",
+      "exe": "rivals-win64-shipping.exe",
+      "folder": "win64",
+      "minutes": 16
+    },
+    {
+      "name": "Roblox",
+      "exe": "roblox.exe",
+      "folder": "roblox",
+      "minutes": 16
+    },
+    {
+      "name": "Aniimo",
+      "exe": "aniimo.exe",
+      "folder": "win64",
+      "minutes": 16
+    },
+    {
+      "name": "Zenless Zone Zero",
+      "exe": "zenlesszonezero.exe",
+      "folder": "zenlesszonezero game",
+      "minutes": 16
+    },
+    {
+      "name": "Fortnite",
+      "exe": "FortniteClient-Win64-Shipping.exe",
+      "folder": "win64",
+      "minutes": 16
+    },
+    {
+      "name": "Genshin Impact",
+      "exe": "GenshinImpact.exe",
+      "folder": "Genshin Impact",
+      "minutes": 16
+    },
+    {
+      "name": "GODDESS OF VICTORY: NIKKE",
+      "exe": "nikke.exe",
       "folder": "Win64",
-      "minutes": 16,
-      "logo": "https://raw.githubusercontent.com/TU_USUARIO/discord-misiones-wiki/main/logos/endfield.png"
+      "minutes": 16
+    },
+    {
+      "name": "Honkai: Star Rail",
+      "exe": "StarRail.exe",
+      "folder": "Games",
+      "minutes": 16
+    },
+    {
+      "name": "Torchlight: Infinite",
+      "exe": "torchlight_infinite.exe",
+      "folder": "Win64",
+      "minutes": 16
+    },
+    {
+      "name": "Skate",
+      "exe": "skate.exe",
+      "folder": "Skate",
+      "minutes": 16
     }
   ]
 }
