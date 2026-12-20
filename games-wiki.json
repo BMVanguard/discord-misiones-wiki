@@ -72,6 +72,10 @@
       "exe": "skate.exe",
       "folder": "Skate",
       "minutes": 16
+    },
+    {
+      "name": "Nombre del Juego",
+      "exe": "ejecutable.exe",
+      "folder": "Win64",
+      "minutes": 16
     }
-  ]
-}
