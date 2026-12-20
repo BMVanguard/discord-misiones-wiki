@@ -15,7 +15,7 @@
     { "name": "Skate", "exe": "skate.exe", "folder": "Skate", "minutes": 16 },
     { "name": "REPO", "exe": "REPO.exe", "folder": "REPO", "minutes": 16 },
     { "name": "VALORANT", "exe": "Valorant-Win64-Shipping.exe", "folder": "Win64", "minutes": 16 },
-    { "name": "Delta Force", "exe": "deltaforceclient-Win64-Shipping.exe", "folder": "Win64", "minutes": 16 }
+    { "name": "Delta Force", "exe": "deltaforceclient-Win64-Shipping.exe", "folder": "Win64", "minutes": 16 },
     { "name": "Silver Palace", "exe": "SilverPalace.exe", "folder": "Win64", "minutes": 16 }
   ]
 }
