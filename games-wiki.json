@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "name": "Arknights: Endfield",
+      "exe": "Endfield.exe",
+      "folder": "Win64",
+      "minutes": 16,
+      "logo": "https://raw.githubusercontent.com/TU_USUARIO/discord-misiones-wiki/main/logos/endfield.png"
+    }
+  ]
+}
