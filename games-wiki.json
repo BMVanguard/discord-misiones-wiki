@@ -74,8 +74,8 @@
       "minutes": 16
     },
     {
-      "name": "Nombre del Juego",
-      "exe": "ejecutable.exe",
-      "folder": "Win64",
+      "name": "R.E.P.O",
+      "exe": "REPO",
+      "folder": "REPO",
       "minutes": 16
     }
